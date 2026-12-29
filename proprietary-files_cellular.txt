@@ -1,4 +1,4 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from caiman-cp4a.261205.008.b2
 
 # Dialer
 product/etc/permissions/com.google.android.dialer.support.xml

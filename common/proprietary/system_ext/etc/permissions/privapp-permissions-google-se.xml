@@ -36,11 +36,15 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.CONTROL_UI_TRACING" />
         <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
         <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
+        <permission name="android.permission.REPORT_UI_LATENCY_STATS" />
     </privapp-permissions>
 
     <privapp-permissions package="com.android.settings">
         <permission name="android.permission.INSTALL_DYNAMIC_SYSTEM"/>
         <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
+        <permission name="android.permission.CONTROL_DEVICE_LIGHTS"/>
+        <permission name="android.permission.MODIFY_AUDIO_ROUTING"/>
+        <permission name="android.permission.GET_REGISTERED_APP_STORE_INFO"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.storagemanager">
@@ -81,6 +85,17 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.ACCESS_HIDDEN_PROFILES_FULL"/>
         <permission name="android.permission.READ_SEARCH_INDEXABLES" />
         <permission name="android.permission.ACCESS_CONTEXTUAL_SEARCH" />
+        <permission name="android.permission.REPORT_UI_LATENCY_STATS" />
+        <!-- Permissions for showing personal context results in cue bar -->
+        <permission name="android.permission.PERSONAL_CONTEXT_PUBLISH_HINTS"/>
+        <permission name="android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS"/>
+        <permission name="android.permission.PERSONAL_CONTEXT_HOST_INSIGHT_SURFACE"/>
+        <permission name="android.permission.PERSONAL_CONTEXT_READ_SETTINGS"/>
+        <!-- Permission for on-device intelligence for home organizer -->
+        <permission name="android.permission.USE_ON_DEVICE_INTELLIGENCE"/>
+        <permission name="android.permission.GET_ROLE_HOLDERS"/>
+        <permission name="android.permission.OBSERVE_ROLE_HOLDERS"/>
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.gsf">
@@ -125,6 +140,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.MODIFY_DAY_NIGHT_MODE"/>
         <permission name="android.permission.CUSTOMIZE_SYSTEM_UI"/>
         <permission name="android.permission.SET_WALLPAPER_DIM_AMOUNT"/>
+        <permission name="android.permission.UPDATE_THEME_SETTINGS"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.feedback">
@@ -164,6 +180,10 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.SCHEDULE_EXACT_ALARM"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
         <permission name="android.permission.CHANGE_OVERLAY_PACKAGES"/>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+        <permission name="android.permission.MANAGE_MULTIUSER_DEVICE_PROVISIONING_STATE"/>
+        <permission name="com.google.android.apps.restore.permission.INSTALL_SELECTED_APPS"/>
+        <permission name="vendor.google.desktop.permission.WRITE_VPD_ACTIVATE_DATE"/>
     </privapp-permissions>
 
 
@@ -213,6 +233,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
         <permission name="android.permission.MANAGE_USERS"/>
         <permission name="android.permission.ACCESS_CONTEXT_HUB"/>
+        <permission name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.oslo">
@@ -288,8 +309,27 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
     </privapp-permissions>
 
+    <privapp-permissions package="com.google.android.apps.aiclocks">
+        <permission name="android.permission.BIND_WALLPAPER" />
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+        <!-- TODO(b/499746485): Swap with UPDATE_LOCKSCREEN_CLOCK_SETTINGS -->
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+    </privapp-permissions>
+
+    <!-- TODO(b/538525950): Migrate to AOSP -->
+    <privapp-permissions package="com.android.customizationbackup">
+        <!-- TODO(b/499746485): Swap with UPDATE_LOCKSCREEN_CLOCK_SETTINGS -->
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+    </privapp-permissions>
+
     <privapp-permissions package="com.android.multiuser">
         <permission name="android.permission.MANAGE_USERS"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+    </privapp-permissions>
+
+    <privapp-permissions package="com.google.SSRestartDetector">
+        <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+        <permission name="android.permission.READ_LOGS"/>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
     </privapp-permissions>
 </permissions>

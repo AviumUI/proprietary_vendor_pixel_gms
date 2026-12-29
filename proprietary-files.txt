@@ -1,4 +1,4 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from caiman-cp4a.261205.008.b2
 
 # AndroidAuto
 product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED
@@ -10,23 +10,23 @@ product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED
 product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
 product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk;OVERRIDES=webview;PRESIGNED
 product/app/WebViewGoogle/WebViewGoogle.apk.gz
-product/priv-app/ScribePrebuilt_v8.4.773573318/ScribePrebuilt_v8.4.773573318.apk;PRESIGNED
+product/priv-app/ScribePrebuilt_v8.7.880674799/ScribePrebuilt_v8.7.880674799.apk;PRESIGNED
 
 # Calculator
-product/app/CalculatorGooglePrebuilt_85006267/CalculatorGooglePrebuilt_85006267.apk;OVERRIDES=ExactCalculator;PRESIGNED
+product/app/CalculatorGooglePrebuilt_85011599/CalculatorGooglePrebuilt_85011599.apk;OVERRIDES=ExactCalculator;PRESIGNED
 
 # Calendar
 product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar2,Calendar,Etar;PRESIGNED
 
 # Clock
-product/priv-app/PrebuiltDeskClockGoogle_76007351/PrebuiltDeskClockGoogle_76007351.apk;OVERRIDES=DeskClock;PRESIGNED
+product/priv-app/PrebuiltDeskClockGoogle_76112331/PrebuiltDeskClockGoogle_76112331.apk;OVERRIDES=DeskClock;PRESIGNED
 
 # Device Personalization Services
-product/priv-app/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10.apk;PRESIGNED
+product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2024/DevicePersonalizationAiAiPrebuiltPixel2024.apk;PRESIGNED
 
 # ExtServices
 system/etc/permissions/privapp_allowlist_com.google.android.ext.services.xml|cff72cd3f779c862506e48150c3f51f63aed98e3
-system/priv-app/GoogleExtServices/GoogleExtServices.apk;OVERRIDES=ExtServices;PRESIGNED|205976a840332d76ed8d2a23cc44429257c93c02
+system/priv-app/GoogleExtServices/GoogleExtServices.apk;OVERRIDES=ExtServices;PRESIGNED|30cbec03d14423d9252d407999d151c6b281b9dd
 
 # Files
 product/priv-app/FilesPrebuilt/FilesPrebuilt.apk;PRESIGNED
@@ -37,12 +37,15 @@ system_ext/priv-app/StorageManagerGoogle/StorageManagerGoogle.apk;OVERRIDES=Stor
 system_ext/app/Flipendo/Flipendo.apk
 
 # Google search
+product/etc/permissions/velvet_app-privapp-permissions.xml
 product/priv-app/Velvet/Velvet.apk;OVERRIDES=QuickSearchBox;PRESIGNED
 
 # Gmail
 product/app/PrebuiltGmail/PrebuiltGmail.apk;OVERRIDES=Email;PRESIGNED
 
 # Google Play
+product/etc/permissions/privapp_allowlist_com.google.android.gmssystem.xml|87c0277f8140deec746d37a3ed2c9b6ca054c02e
+product/etc/sysconfig/preinstalled_packages_com.google.android.gmssystem.xml|a0ffc93ece0933220ce02f1f6dae4f7fcc824873
 product/priv-app/ConfigUpdater/ConfigUpdater.apk;PRESIGNED
 product/priv-app/Phonesky/Phonesky.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/app_chimera/m/PrebuiltGmsCoreVic_AdsDynamite/PrebuiltGmsCoreVic_AdsDynamite.apk;PRESIGNED
@@ -57,12 +60,12 @@ product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPl
 product/priv-app/PrebuiltGmsCore/m/optional/MlkitBarcodeUIPrebuilt.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/m/optional/TfliteDynamitePrebuilt.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/m/optional/VisionBarcodePrebuilt.apk;PRESIGNED
-product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk;PRESIGNED
+product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk;PRESIGNED|93d0556e5eeec1bc9288bf9c0156029fc0cd6414
 system/app/GoogleExtShared/GoogleExtShared.apk;OVERRIDES=ExtShared;PRESIGNED
 system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk;PRESIGNED
 
 # Intelligence
-product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk;PRESIGNED
+product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk;PRESIGNED
 product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk;PRESIGNED
 
 # Keyboard
@@ -81,6 +84,15 @@ product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk;PRESIGNED
 # Offline VoiceRecognition Models
 product/usr/srec/en-US/SODA_punctuation_config.pb
 product/usr/srec/en-US/SODA_punctuation_model.tflite
+product/usr/srec/en-US/config.pumpkin
+product/usr/srec/en-US/g2p
+product/usr/srec/en-US/g2p.syms
+product/usr/srec/en-US/g2p_phonemes.syms
+product/usr/srec/en-US/metadata
+product/usr/srec/en-US/monastery_config.pumpkin
+product/usr/srec/en-US/offline_action_data.pb
+product/usr/srec/en-US/pumpkin.mmap
+product/usr/srec/en-US/semantics.pumpkin
 product/usr/srec/en-US/acousticmodel/LARGE_RNNT_VOICE_ACTIONS_EP_UNIFIED_FRONTEND.endpointer_portable_lstm_mean_stddev
 product/usr/srec/en-US/acousticmodel/LARGE_RNNT_VOICE_ACTIONS_EP_UNIFIED_FRONTEND.endpointer_portable_lstm_model
 product/usr/srec/en-US/acousticmodel/MARBLE_VOICE_ACTIONS_EP_UNIFIED_FRONTEND.endpointer_portable_lstm_mean_stddev
@@ -89,7 +101,6 @@ product/usr/srec/en-US/acousticmodel/SODA_DICTATION_EP_UNIFIED_FRONTEND.endpoint
 product/usr/srec/en-US/acousticmodel/SODA_DICTATION_EP_UNIFIED_FRONTEND.endpointer_portable_lstm_model
 product/usr/srec/en-US/acousticmodel/SODA_DICTATION_EP_UNIFIED_FRONTEND_LANGID.endpointer_portable_lstm_mean_stddev
 product/usr/srec/en-US/acousticmodel/SODA_DICTATION_EP_UNIFIED_FRONTEND_LANGID.endpointer_portable_lstm_model
-product/usr/srec/en-US/config.pumpkin
 product/usr/srec/en-US/configs/LANGUAGE_IDENTIFICATION.config
 product/usr/srec/en-US/configs/ONDEVICE_MEDIUM_CONTINUOUS.config
 product/usr/srec/en-US/configs/ONDEVICE_MEDIUM_SHORT.config
@@ -128,20 +139,12 @@ product/usr/srec/en-US/endtoendmodel/medium-joint_prior.tflite
 product/usr/srec/en-US/endtoendmodel/medium-rank_candidates_acoustic.tflite
 product/usr/srec/en-US/endtoendmodel/medium.syms.compact
 product/usr/srec/en-US/endtoendmodel/medium.wpm.portable
-product/usr/srec/en-US/g2p
-product/usr/srec/en-US/g2p.syms
-product/usr/srec/en-US/g2p_phonemes.syms
 product/usr/srec/en-US/langid/ONDEVICE_langid.tflite
 product/usr/srec/en-US/langid/application_params_langid_stream_multiclass_ONDEVICE
 product/usr/srec/en-US/magic_mic/MARBLE_V2_acoustic_meanstddev_vector
 product/usr/srec/en-US/magic_mic/MARBLE_V2_acoustic_model.int8.tflite
 product/usr/srec/en-US/magic_mic/MARBLE_V2_model.int8.tflite
 product/usr/srec/en-US/magic_mic/MARBLE_V2_vocabulary.syms
-product/usr/srec/en-US/metadata
-product/usr/srec/en-US/monastery_config.pumpkin
-product/usr/srec/en-US/offline_action_data.pb
-product/usr/srec/en-US/pumpkin.mmap
-product/usr/srec/en-US/semantics.pumpkin
 product/usr/srec/en-US/voice_match/MARBLE_speakerid.tflite
 product/usr/srec/en-US/voice_match/MARBLE_voice_filter.tflite
 
@@ -159,7 +162,7 @@ product/overlay/SettingsGoogle__caiman__auto_generated_rro_product.apk:product/o
 product/overlay/SettingsProvider__caiman__auto_generated_rro_product.apk:product/overlay/SettingsProviderOverlay_GMS.apk
 product/overlay/SystemUIGoogle__caiman__auto_generated_rro_product.apk:product/overlay/SystemUIOverlay_GMS.apk
 product/overlay/TeleService__caiman__auto_generated_rro_product.apk:product/overlay/TeleServiceOverlay_GMS.apk
-product/overlay/Telecom__caiman__auto_generated_rro_product.apk:product/overlay/TelecomOverlay_GMS.apk
+product/overlay/TelecomOverlayDeprecatedGoogle.apk:product/overlay/TelecomOverlay_GMS.apk
 product/overlay/framework-res__caiman__auto_generated_rro_product.apk:product/overlay/framework-resOverlay_GMS.apk
 
 # NgaResources
@@ -169,9 +172,11 @@ product/etc/sysconfig/nga.xml
 # Permissions
 product/etc/default-permissions/default-permissions-com.google.android.apps.pixel.agent.xml
 product/etc/default-permissions/default-permissions-safetyhub.xml
+product/etc/default-permissions/default-permissions_talkback.xml
 product/etc/default-permissions/default-permissions.xml
 product/etc/permissions/privapp-permissions-google-p.xml
 product/etc/permissions/split-permissions-google.xml
+system/etc/default-permissions/default-permissions_googleprintrecommendationservice.xml
 system/etc/permissions/privapp-permissions-google.xml
 system_ext/etc/permissions/privapp-permissions-google-se.xml
 
@@ -190,32 +195,34 @@ product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk;OVERRIDES=EmergencyInfo
 system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk
 
 # Security
-product/app/DevicePolicyPrebuilt-v10334460/DevicePolicyPrebuilt-v10334460.apk;PRESIGNED
+product/app/DevicePolicyPrebuilt-v10572820/DevicePolicyPrebuilt-v10572820.apk;PRESIGNED
 product/etc/security/fsverity/gms_fsverity_cert.der
 product/etc/security/fsverity/play_store_fsi_cert.der
 
 # Setup
 product/etc/permissions/com.google.android.apps.setupwizard.searchselector.xml
-product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk;OVERRIDES=OneTimeInitializer;PRESIGNED
-product/priv-app/GoogleRestorePrebuilt-v842048/GoogleRestorePrebuilt-v842048.apk;PRESIGNED
+product/priv-app/GoogleRestorePrebuilt-v1111728/GoogleRestorePrebuilt-v1111728.apk;PRESIGNED
 product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED
 product/priv-app/SearchSelectorPrebuilt/SearchSelectorPrebuilt.apk;PRESIGNED
 
 # Sound
-product/app/SoundAmplifierPrebuilt_v4.8.758106410/SoundAmplifierPrebuilt_v4.8.758106410.apk;PRESIGNED
+product/app/SoundAmplifierPrebuilt_v4.91.886631805/SoundAmplifierPrebuilt_v4.91.886631805.apk;PRESIGNED
 
 # Switch Access
-product/app/SwitchAccessPrebuilt_1.16.0.726766860/SwitchAccessPrebuilt_1.16.0.726766860.apk;PRESIGNED
+product/app/SwitchAccessPrebuilt_1.17.0.877181440/SwitchAccessPrebuilt_1.17.0.877181440.apk;PRESIGNED
 
 # Sysconfig
 product/etc/preferred-apps/google.xml
 product/etc/sysconfig/contextual_search.xml
 product/etc/sysconfig/game_service.xml
 product/etc/sysconfig/google-hiddenapi-package-whitelist.xml
+product/etc/sysconfig/google-initial-package-stopped-states.xml
+product/etc/sysconfig/google-install-constraints-package-allowlist.xml
 product/etc/sysconfig/google-staged-installer-whitelist.xml
 product/etc/sysconfig/google.xml
 product/etc/sysconfig/google_build.xml
 product/etc/sysconfig/nexus.xml
+product/etc/sysconfig/pixel_2017-initial-package-stopped-states.xml
 product/etc/sysconfig/pixel_experience_2017.xml
 product/etc/sysconfig/pixel_experience_2018.xml
 product/etc/sysconfig/pixel_experience_2019.xml
@@ -230,11 +237,7 @@ product/etc/sysconfig/pixel_experience_2023.xml
 product/etc/sysconfig/pixel_experience_2023_midyear.xml
 product/etc/sysconfig/pixel_experience_2024.xml
 product/etc/sysconfig/pixel_experience_2024_midyear.xml
-product/etc/sysconfig/preinstalled-packages-product-pixel-2017-and-newer.xml
-product/etc/sysconfig/preinstalled-packages-product-pixel-2018-and-newer.xml
-product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
-product/etc/sysconfig/preinstalled-packages-product-pixel-2022-and-newer.xml
-product/etc/sysconfig/preinstalled-packages-product-pixel-2023-and-newer.xml
+product/etc/sysconfig/preinstalled-packages-merged-product.xml
 
 # Tags
 system/priv-app/TagGoogle/TagGoogle.apk;OVERRIDES=Tag;PRESIGNED

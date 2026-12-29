@@ -1,4 +1,5 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from caiman-cp4a.261205.008.b2
 
 # AICore
-product/priv-app/AICorePrebuilt-aicore_20250130.00_RC01/AICorePrebuilt-aicore_20250130.00_RC01.apk;PRESIGNED
+product/etc/permissions/com.google.android.feature.aicore_gms_onboarded.xml
+product/priv-app/AICorePrebuilt-aicore_20260703.00_RC01/AICorePrebuilt-aicore_20260703.00_RC01.apk;PRESIGNED

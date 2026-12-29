@@ -16,7 +16,7 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/system_ext/lib64/libpowerstatshaldataprovider.so"],
-			shared_libs: ["android.hardware.power.stats@1.0", "libhidlbase", "liblog", "libnativehelper", "libprotobuf-cpp-lite", "libutils", "libbinder_ndk", "android.hardware.power.stats-V1-ndk", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["android.hardware.power.stats@1.0", "libhidlbase", "liblog", "libnativehelper", "libprotobuf-cpp-lite", "libutils", "libbinder_ndk", "android.hardware.power.stats-V1-ndk", "libc++", "libc", "libm", "libdl"],
 		},
 	},
 	compile_multilib: "64",
@@ -52,6 +52,7 @@ android_app_import {
 	name: "DocumentsUIGoogle",
 	owner: "pixel/gms",
 	apk: "proprietary/system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["DocumentsUI"],
 	preprocessed: true,
 	presigned: true,
@@ -88,10 +89,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "CalculatorGooglePrebuilt_85006267",
+	name: "CalculatorGooglePrebuilt_85011599",
 	owner: "pixel/gms",
-	apk: "proprietary/product/app/CalculatorGooglePrebuilt_85006267/CalculatorGooglePrebuilt_85006267.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/app/CalculatorGooglePrebuilt_85011599/CalculatorGooglePrebuilt_85011599.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["ExactCalculator"],
 	preprocessed: true,
 	presigned: true,
@@ -105,7 +106,7 @@ android_app_import {
 	name: "CalendarGooglePrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["Calendar2", "Calendar", "Etar"],
 	preprocessed: true,
 	presigned: true,
@@ -129,9 +130,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "DevicePolicyPrebuilt-v10334460",
+	name: "DevicePolicyPrebuilt-v10572820",
 	owner: "pixel/gms",
-	apk: "proprietary/product/app/DevicePolicyPrebuilt-v10334460/DevicePolicyPrebuilt-v10334460.apk",
+	apk: "proprietary/product/app/DevicePolicyPrebuilt-v10572820/DevicePolicyPrebuilt-v10572820.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -144,7 +146,7 @@ android_app_import {
 	name: "GoogleContacts",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/GoogleContacts/GoogleContacts.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["Contacts", "Contacts2"],
 	preprocessed: true,
 	presigned: true,
@@ -158,6 +160,7 @@ android_app_import {
 	name: "GoogleTTS",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/GoogleTTS/GoogleTTS.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["PicoTts"],
 	preprocessed: true,
 	presigned: true,
@@ -171,7 +174,7 @@ android_app_import {
 	name: "LatinIMEGooglePrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["LatinIME"],
 	preprocessed: true,
 	presigned: true,
@@ -197,7 +200,7 @@ android_app_import {
 	name: "Maps",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/Maps/Maps.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -246,7 +249,7 @@ android_app_import {
 	name: "Photos",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/Photos/Photos.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["Gallery2", "Glimpse"],
 	preprocessed: true,
 	presigned: true,
@@ -260,7 +263,7 @@ android_app_import {
 	name: "PrebuiltGmail",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/PrebuiltGmail/PrebuiltGmail.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["Email"],
 	preprocessed: true,
 	presigned: true,
@@ -271,9 +274,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "SoundAmplifierPrebuilt_v4.8.758106410",
+	name: "SoundAmplifierPrebuilt_v4.91.886631805",
 	owner: "pixel/gms",
-	apk: "proprietary/product/app/SoundAmplifierPrebuilt_v4.8.758106410/SoundAmplifierPrebuilt_v4.8.758106410.apk",
+	apk: "proprietary/product/app/SoundAmplifierPrebuilt_v4.91.886631805/SoundAmplifierPrebuilt_v4.91.886631805.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -283,10 +287,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "SwitchAccessPrebuilt_1.16.0.726766860",
+	name: "SwitchAccessPrebuilt_1.17.0.877181440",
 	owner: "pixel/gms",
-	apk: "proprietary/product/app/SwitchAccessPrebuilt_1.16.0.726766860/SwitchAccessPrebuilt_1.16.0.726766860.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/app/SwitchAccessPrebuilt_1.17.0.877181440/SwitchAccessPrebuilt_1.17.0.877181440.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -324,7 +328,7 @@ android_app_import {
 	name: "talkback",
 	owner: "pixel/gms",
 	apk: "proprietary/product/app/talkback/talkback.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -337,7 +341,7 @@ android_app_import {
 	name: "AndroidAutoStubPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -361,10 +365,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02",
+	name: "DeviceIntelligenceNetworkPrebuiltAstrea",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -375,10 +379,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10",
+	name: "DevicePersonalizationAiAiPrebuiltPixel2024",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10/DevicePersonalizationPrebuiltPixel2024-playstore_aiai_20250306.00_RC10.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2024/DevicePersonalizationAiAiPrebuiltPixel2024.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -392,7 +396,7 @@ android_app_import {
 	name: "FilesPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/FilesPrebuilt/FilesPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -403,24 +407,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "GoogleOneTimeInitializer",
+	name: "GoogleRestorePrebuilt-v1111728",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk",
-	overrides: ["OneTimeInitializer"],
-	preprocessed: true,
-	presigned: true,
-	dex_preopt: {
-		enabled: false,
-	},
-	privileged: true,
-	product_specific: true,
-}
-
-android_app_import {
-	name: "GoogleRestorePrebuilt-v842048",
-	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/GoogleRestorePrebuilt-v842048/GoogleRestorePrebuilt-v842048.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/priv-app/GoogleRestorePrebuilt-v1111728/GoogleRestorePrebuilt-v1111728.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -447,7 +437,7 @@ android_app_import {
 	name: "Phonesky",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/Phonesky/Phonesky.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -458,10 +448,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "PrebuiltDeskClockGoogle_76007351",
+	name: "PrebuiltDeskClockGoogle_76112331",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/PrebuiltDeskClockGoogle_76007351/PrebuiltDeskClockGoogle_76007351.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	apk: "proprietary/product/priv-app/PrebuiltDeskClockGoogle_76112331/PrebuiltDeskClockGoogle_76112331.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["DeskClock"],
 	preprocessed: true,
 	presigned: true,
@@ -580,7 +570,6 @@ android_app_import {
 	name: "AndroidPlatformServices",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPlatformServices.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -594,6 +583,7 @@ android_app_import {
 	name: "MlkitBarcodeUIPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/PrebuiltGmsCore/m/optional/MlkitBarcodeUIPrebuilt.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -633,7 +623,7 @@ android_app_import {
 	name: "PrebuiltGmsCoreVic",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -647,7 +637,7 @@ android_app_import {
 	name: "SafetyHubPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["EmergencyInfo"],
 	preprocessed: true,
 	presigned: true,
@@ -659,9 +649,10 @@ android_app_import {
 }
 
 android_app_import {
-	name: "ScribePrebuilt_v8.4.773573318",
+	name: "ScribePrebuilt_v8.7.880674799",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/ScribePrebuilt_v8.4.773573318/ScribePrebuilt_v8.4.773573318.apk",
+	apk: "proprietary/product/priv-app/ScribePrebuilt_v8.7.880674799/ScribePrebuilt_v8.7.880674799.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -675,7 +666,7 @@ android_app_import {
 	name: "SearchSelectorPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/SearchSelectorPrebuilt/SearchSelectorPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -689,7 +680,7 @@ android_app_import {
 	name: "SettingsIntelligenceGooglePrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -703,7 +694,7 @@ android_app_import {
 	name: "TurboPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/TurboPrebuilt/TurboPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -717,7 +708,7 @@ android_app_import {
 	name: "Velvet",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/Velvet/Velvet.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["QuickSearchBox"],
 	preprocessed: true,
 	presigned: true,
@@ -732,7 +723,7 @@ android_app_import {
 	name: "WellbeingPrebuilt",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -757,6 +748,7 @@ android_app_import {
 	name: "Flipendo",
 	owner: "pixel/gms",
 	apk: "proprietary/system_ext/app/Flipendo/Flipendo.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	certificate: "platform",
 	dex_preopt: {
 		enabled: false,
@@ -768,7 +760,7 @@ android_app_import {
 	name: "GoogleServicesFramework",
 	owner: "pixel/gms",
 	apk: "proprietary/system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -782,6 +774,7 @@ android_app_import {
 	name: "StorageManagerGoogle",
 	owner: "pixel/gms",
 	apk: "proprietary/system_ext/priv-app/StorageManagerGoogle/StorageManagerGoogle.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["StorageManager"],
 	preprocessed: true,
 	presigned: true,
@@ -794,7 +787,7 @@ android_app_import {
 
 android_app_import {
 	name: "TurboAdapter",
-    required: ["LibPowerStatsSymLink"],
+	required: ["LibPowerStatsSymLink"],
 	owner: "pixel/gms",
 	apk: "proprietary/system_ext/priv-app/TurboAdapter/TurboAdapter.apk",
 	certificate: "platform",
@@ -809,6 +802,7 @@ android_app_import {
 	name: "GoogleDialer",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/GoogleDialer/GoogleDialer.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["Dialer"],
 	preprocessed: true,
 	presigned: true,
@@ -823,7 +817,7 @@ android_app_import {
 	name: "PrebuiltBugle",
 	owner: "pixel/gms",
 	apk: "proprietary/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk",
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	overrides: ["messaging"],
 	preprocessed: true,
 	presigned: true,
@@ -842,9 +836,10 @@ dex_import {
 }
 
 android_app_import {
-	name: "AICorePrebuilt-aicore_20250130.00_RC01",
+	name: "AICorePrebuilt-aicore_20260703.00_RC01",
 	owner: "pixel/gms",
-	apk: "proprietary/product/priv-app/AICorePrebuilt-aicore_20250130.00_RC01/AICorePrebuilt-aicore_20250130.00_RC01.apk",
+	apk: "proprietary/product/priv-app/AICorePrebuilt-aicore_20260703.00_RC01/AICorePrebuilt-aicore_20260703.00_RC01.apk",
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -853,4 +848,3 @@ android_app_import {
 	privileged: true,
 	product_specific: true,
 }
-
